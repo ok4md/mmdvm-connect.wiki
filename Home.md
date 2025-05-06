@@ -10,7 +10,7 @@ Address=127.0.0.1
 Port=62931 
 Password=passw0rd
 
-Device B, MMDVM.ini:
+Device B, MMDVM.ini: # same for Device C, Device D .....
 Address="Device A IP"
 Port=62931 
 Password=passw0rd
