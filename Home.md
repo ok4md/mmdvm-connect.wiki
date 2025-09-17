@@ -1,5 +1,5 @@
 <B>mmdvm-connect wiki!</B>
-
+IP link:
 Connect your MMDVM hotspot (or repeater) directly to another MMDVM hotspot (or repeater). Always working on 2nd Time Slot.
 (DMR mode only)
 
